@@ -1,8 +1,7 @@
+#  E-commerce as a Disruptive Technology
+Civilization has indeed come a long way, which can be primarily attributed to the progression driven by technological advancements. However, there is still continuous development in the field of technology that is bringing paradigm shifts. These technologies are often referred to as disrupted technology.
 
-
-
-
-
+## Reasons Why E-Commerce is Considered a Disruptive Innovation 
 
 
 
@@ -12,6 +11,8 @@ The impacts of e-commerce as a disruptive technology can be boiled down to three
 ## 1. Altering How Consumers Operate
 
 The rise of e-commerce revolutionized consumer behavior since consumers can control “where, when, and how to shop” (ESW, 2022). They don't need to worry about the “shopping hours” or “shop locations” of physical establishments to make transactions. When people come to online platforms, they know that they can access specific products that are unavailable in physical establishments due to the wider options and scope that e-commerce provides. Especially if they have no time to wander around the mall, they can rely on e-commerce for transactions (Meteor Space, 2022).
+
+![](https://github.com/MMS-142-Group-A/mms142-groupa-2022/blob/main/Cath's%20visual%20aids_under%20E-commerce%20as%20a%20Disruptive%20Technology/e-com%20visual4.png)
 
 With the consumer at the center of the system, the expectations of the consumers have also shifted. Similar to other online platforms, e-commerce is a learning system made to cater to individuals by learning from their activity within the interface to create a mindset that the shopping experience should be a personalized one. Such subconscious influence on their mindset creates a greater expectation of consumers to companies and other shops to make their experience personalized (ESW 2022). 
 
@@ -30,4 +31,4 @@ On the other hand, data collection features in e-commerce platforms provide busi
 Transactions are becoming more flexible because of e-commerce, consumers are much smarter because of ability to compare prices of similar products from different shops that are instantly available in one platform instead of canvassing them separately. Meanwhile, businesses are forced to open up several payment methods to accommodate the preferences of each consumer (Dey, 2022).
 
 ## 3. Altered How Industries Operate
-Business owners do not need a physical store to conduct business and those that switch to online platforms are leaving behind a lot of vacancies from their previous locations (e.g. shopping malls, renting spaces). These malls that used to house businesses are not exactly receiving regression, rather they are predicted to adapt to the changes brought up by e-commerce. According to Kodali (2022), these malls will shift to hosting more physical service-based businesses instead of product-based shops. Product-based shops either switch to e-commerce or exist in both e-commerce and physical stores, thus the establishment will cater these type of tenants. Malls will adapt by welcoming more occupants that will use the spaces for civic activity offices, hair salons, clinics (for people/pets), gyms, and other in person services to fill in the vacant spaces. In return, it will change how people envisioned malls and those of the similar operational industry.
+Business owners do not need a physical store to conduct business and those that switch to online platforms are leaving behind a lot of vacancies from their previous locations (e.g. shopping malls, renting spaces). These malls that used to house businesses are not exactly receiving regression, rather they are predicted to adapt to the changes brought up by e-commerce. According to Kodali (2022), these malls will shift to hosting more physical service-based businesses instead of product-based shops. Product-based shops either switch to e-commerce or exist in both e-commerce and physical stores, thus the establishment will cater these type of tenants. Malls will adapt by welcoming more occupants that will use the spaces for civic activity offices, hair salons, clinics (for people/pets), gyms, and other in person services to fill in the vacant spaces. In return, it will change how people envisioned malls and those of the similar operational industry. 
