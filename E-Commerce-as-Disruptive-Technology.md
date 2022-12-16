@@ -1,10 +1,32 @@
 #  E-commerce as a Disruptive Technology
 Civilization has indeed come a long way, which can be primarily attributed to the progression driven by technological advancements. However, there is still continuous development in the field of technology that is bringing paradigm shifts. These technologies are often referred to as disrupted technology.
 
+(insert)
+
 ## Reasons Why E-Commerce is Considered a Disruptive Innovation 
 
+### E-Commerce made transactions simple, and convenient 
+
+(insert)
 
 
+### The trend of e-commerce over time and how it alters the way consumers, businesses, and the industry operate.
+
+(insert)
+
+In the Philippines, e-commerce contributed 5.5 percent to the national economy. This allowed MSMEs to recover from the repercussions of the pandemic, as they were forced to stop their business operations (Humarang, 2022). Because of online business platforms, local businesses could resume operation and create new opportunities for new firms to enter the market. Hani (2021) stated in their article that e-commerce and the digital economy took the spot of one of the key engines of economic growth in the country, whereas, from 599 billion pesos in 2020, the contribution of e-commerce to GDP grew to 1.2 trillion pesos in 2022.
+
+(insert)
+
+### The emergence of new platforms for shopping apart from physical establishments changed the meaning of “shopping” (without completely replacing those physical establishments entirely) 
+
+(insert)
+
+***
+
+# The Impact of E-commerce on Physical Business Establishments
+      
+(insert)
 
 The impacts of e-commerce as a disruptive technology can be boiled down to three individual components of the business system namely (1) Consumer, (2) Business, and (3) Industry, the following aims to elaborate and give specificity on how e-commerce was able to change the way they operate: 
 
