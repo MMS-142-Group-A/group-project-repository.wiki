@@ -38,6 +38,8 @@ Andrew Bloomenthal (2022) defined Electronic Commerce or E-commerce as the onlin
 
 ### 1. Unguaranteed Product Quality
 
+As a buyer, it is worth noting that the quality of a product may vary among shops. The goods you may purchase might be damaged en route to your location, or the product is simply of poor quality. There is no sure way of knowing if the product is good outside of ratings and reviews from other e-commerce users.
+
 ### 2. Data Breaches and Hacks 
 
 ### 3. Lack of Credibility 
