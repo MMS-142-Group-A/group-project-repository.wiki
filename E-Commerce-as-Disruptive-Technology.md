@@ -20,7 +20,6 @@ Before the pandemic, Shopee was already making noise in the industry (The Manila
 In the Philippines, e-commerce contributed 5.5 percent to the national economy. This allowed MSMEs to recover from the repercussions of the pandemic, as they were forced to stop their business operations (Humarang, 2022). Because of online business platforms, local businesses could resume operation and create new opportunities for new firms to enter the market. Hani (2021) stated in their article that e-commerce and the digital economy took the spot of one of the key engines of economic growth in the country, whereas, from 599 billion pesos in 2020, the contribution of e-commerce to GDP grew to 1.2 trillion pesos in 2022.
  
 Now, because of its convenience and popularity, from buy-and-sell websites and online live selling to applications like Lazada, Zalora, and FoodPanda. As e-commerce expands and grows, its sales increases to continue surpassing its incumbent.
-_(insert infos)_
 
 ![](https://github.com/MMS-142-Group-A/group-project-repository/blob/master/visuals%2C%20bg%2C%20%26%20graphics/bf2.png)
 
