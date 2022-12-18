@@ -40,7 +40,8 @@ In this period of globalization, the power of machines aid in how the sellers ca
 # The Impact of E-commerce on Physical Business Establishments
 ![](https://github.com/MMS-142-Group-A/group-project-repository/blob/master/visuals%2C%20bg%2C%20%26%20graphics/bf3.png)      
 
-_(insert infos)_
+Malls and retail shops used to be the predominant choice of consumers to purchase products. But the increased availability of E-commerce makes it much easier and more convenient for consumers to shop, which led some physical stores to shut down. And as more people shop online, there is a reduction in the number of jobs in the retail sector. It opens an opportunity for small businesses to introduce their products using e-commerce, which creates increased competition amongst small businesses and traditional stores. E-commerce has been continuously growing and expanding over the years. It is a fact that it helps a lot of businesses in establishing their name, and people cannot deny the fact of how it affects society as a whole.
+
 
 The impacts of e-commerce as a disruptive technology can be boiled down to three individual components of the business system namely (1) Consumer, (2) Business, and (3) Industry, the following aims to elaborate and give specificity on how e-commerce was able to change the way they operate: 
 
