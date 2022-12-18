@@ -1,15 +1,21 @@
 #  E-commerce as a Disruptive Technology
 Civilization has indeed come a long way, which can be primarily attributed to the progression driven by technological advancements. However, there is still continuous development in the field of technology that is bringing paradigm shifts. These technologies are often referred to as disrupted technology.
 
+Disruptive Technology is a process by which smaller companies create an opportunity to keep up with established businesses called the “incumbent” by offering cheaper products and services and catering to customers' needs which... (Larson, 2016). It has two types, Low-market disruption, which offers cheaper products and services, and the needs of the bottom of the market of its incumbent until it moves up in the market and caters to its incumbent mainstream market (Larson, 2016; Marketing Schools, 2020). Another type is called New-market disruption, which offers cheaper alternative products and services for the customers' needs that's been unserved (Marketing Schools, 2020). 
 
 ## Reasons Why E-Commerce is Considered a Disruptive Innovation 
-
 ### E-Commerce made transactions simple, and convenient 
-"insert infos here"
+Disruptive technology is not about upgrading services or products, which is what sustaining innovation is all about. Disruptive innovation is about making new services or products that are simple and cheap that meet the needs of customers, which makes them more available in the market. E-commerce is like that. Compared to physical shopping establishments, it offers accessibility to transactions making it simple, which is what customers need. The simplicity and accessibility of E-commerce are evident through…
+* Shopping without worrying about the opening and closing time of the physical store and not going out in the comfort of their home (Malloy, 2019).
+* Much cheaper products compared to the products available in malls and/or offers a variety of much cheaper alternatives  (Malloy, 2019).
+* having an enormous variety of products that you can easily browse using their gadgets to see which to purchase without the hassle of roaming around the physical business establishments (Malloy, 2019).
 
 
 ### The trend of e-commerce over time and how it alters the way consumers, businesses, and the industry operate.
-"insert infos here"
+In the earliest years of e-commerce, websites like Amazon and eBay already existed (BigCommerce, n.d.). Then, in recent years in the Philippines, buy and sell websites such as Sulit.com.ph became known to Filipinos (Phoebe, 2013). They also had TV commercials. Even Instagram shops and Facebook Marketplace are also already present. And before the pandemic, Shopee was already making noise in the industry (The Manila Times, 2018). But before, these kinds of e-commerce websites didn't seem like a threat to business establishments like malls. However, the pandemic came, which made drastic changes in how customers avail products and services and even how businesses sell products because of the need for a new safe way of transactions without close contact with the people because of the COVID-19 Virus. And E-commerce provided that need at that time. Many businesses went online and built their online presence. 
+
+Now because of its convenience, it is still popular, from buy-and-sell websites and online live selling to applications like Lazada, Zalora, and FoodPanda. As e-commerce expands and as the growth in its sales increases, it will continue to surpass its incumbent.
+
 
 ![](https://github.com/MMS-142-Group-A/group-project-repository/blob/master/visuals%2C%20bg%2C%20%26%20graphics/bf1.png)
 
