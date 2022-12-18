@@ -21,8 +21,6 @@ Now because of its convenience, it is still popular, from buy-and-sell websites 
 
 ![](https://github.com/MMS-142-Group-A/group-project-repository/blob/master/visuals%2C%20bg%2C%20%26%20graphics/bf1.png)
 
-"insert infos here"
-
 ![](https://github.com/MMS-142-Group-A/group-project-repository/blob/master/visuals%2C%20bg%2C%20%26%20graphics/bf2.png)
 
 ### The emergence of new platforms for shopping apart from physical establishments changed the meaning of “shopping” (without completely replacing those physical establishments entirely) 
