@@ -6,26 +6,15 @@ Disruptive Technology is a process where smaller companies create an opportunity
 ## Reasons Why E-Commerce is Considered a Disruptive Innovation 
 
 ### E-Commerce made transactions simple, and convenient 
-
-Disruptive technology is unnecessarily about upgrading services or products, it is the inclusion of what sustaining innovation is.
-
-Disruptive innovation is the creation of new services or products that are simple and cheap, these meet the needs of customers, which results in their high availability in the market. E-commerce goes the same flow as innovation. Compared to physical shopping in establishments, it offers accessibility to transactions conveniently; a kind of service that consumers need. E-commerce's coherence is evident through…
-
-* Shopping without worrying about the schedules of physical stores and leaving the comfort of their home (Malloy, 2019).
-* Much cheaper products compared to the products available in malls and/or offers a variety of much cheaper alternatives (Malloy, 2019).
-* Having an enormous variety of products that you can easily browse using their gadgets to see which to purchase without the hassle of roaming around the physical business establishments (Malloy, 2019).
+"insert infos here"
 
 
 ### The trend of e-commerce over time and how it alters the way consumers, businesses, and the industry operate.
-In the earliest years of e-commerce, websites like Amazon and eBay already existed (BigCommerce, n.d.). Then, in recent years in the Philippines, buy and sell websites such as Sulit.com.ph became known to Filipinos (Phoebe, 2013). They had TV commercials. Even Instagram shops and Facebook Marketplace were already present.
-
-Before the pandemic, Shopee was already making noise in the industry (The Manila Times, 2018). Still, these kinds of e-commerce websites didn't threaten physical business establishments. However, the pandemic changed how customers purchase products and avail services. Furthermore, a new normal strategy in businesses implements a safe way of contactless transactions to avoid the spread of the COVID-19 Virus. E-commerce ultimately helped keep the market running. Many companies produce their own online businesses. This phenomenon was evident in the rising share of digital retail trade in the global market from 14 percent pre-pandemic (2019) to 17 percent during the pandemic (2020) (UNCTAD, 2021).
+"insert infos here"
 
 ![](https://github.com/MMS-142-Group-A/group-project-repository/blob/master/visuals%2C%20bg%2C%20%26%20graphics/bf1.png)
 
-In the Philippines, e-commerce contributed 5.5 percent to the national economy. This allowed MSMEs to recover from the repercussions of the pandemic, as they were forced to stop their business operations (Humarang, 2022). Because of online business platforms, local businesses could resume operation and create new opportunities for new firms to enter the market. Hani (2021) stated in their article that e-commerce and the digital economy took the spot of one of the key engines of economic growth in the country, whereas, from 599 billion pesos in 2020, the contribution of e-commerce to GDP grew to 1.2 trillion pesos in 2022.
- 
-Now, because of its convenience and popularity, from buy-and-sell websites and online live selling to applications like Lazada, Zalora, and FoodPanda. As e-commerce expands and grows, its sales increases to continue surpassing its incumbent.
+"insert infos here"
 
 ![](https://github.com/MMS-142-Group-A/group-project-repository/blob/master/visuals%2C%20bg%2C%20%26%20graphics/bf2.png)
 
