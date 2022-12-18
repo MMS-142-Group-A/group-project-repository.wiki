@@ -15,12 +15,15 @@ E-commerce uses ICT to support a business' external relationships and interactio
 ### 3. Business to Government (B2G)
 
 ### 4. Consumer to Consumer (C2C)
+C2C E-commerce refers to consumer-to-consumer transactions. Customers purchase goods from other customers through a third-party platform or business. Some examples of this are through the use of online auction-listing websites and selling applications. Some examples of these are eBay, Mercari, OLX, and Depop.
 
 
 ### 5. Consumer to Business (C2B)
+C2B E-commerce refers to consumer-to-business transactions. In this type of e-commerce model, the consumer provides value to the business. Consumers offer products or services to businesses in change for payment or other benefits. This type of E-commerce transaction allows the consumer and the business to have a mutually beneficial relationship. An example of this is an influencer promoting a business through the use of affiliate links. 
 
 
 ### 6. Consumer to Government (C2G)
+C2G E-Commerce refers to the consumer-to-government business model. This type of e-commerce bridges the gap between the citizens and the government. C2G e-commerce makes transactions with the government more accessible and convenient. An example of this is paying electricity bills through the use of e-commerce platforms like G-Cash. 
 
 
 # Advantages and Disadvantages
