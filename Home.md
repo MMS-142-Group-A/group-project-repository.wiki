@@ -54,6 +54,12 @@ As a buyer, it is worth noting that the quality of a product may vary among shop
 
 ### 2. Data Breaches and Hacks 
 
+Business platforms could be hacked, which is the harsh reality of online commerce. Customers want assurance that their financial information is not shared or compromised when they make an online purchase. Malicious hackers target businesses and organizations who take customer information from their databases. Not only does this undermine the trust in the company, but it may also have financial and legal repercussions.
+
 ### 3. Lack of Credibility 
 
+People and relationships play a large part in business. Because there are fewer face-to-face interactions in the e-commerce world, developing those relationships can be more difficult.
+
 ### 4. Complexity in Regulations 
+
+Online retailers may need to abide by local laws in their nations or states as well as the residences of their customers when selling to customers in other countries. This might make accounting, taxation, and compliance very complicated.
