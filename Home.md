@@ -9,10 +9,13 @@ E-commerce uses ICT to support a business' external relationships and interactio
 # The 6 Types of E-Commerce
 
 ### 1. Business to Consumer (B2C)
+The most common type of business model. B2C E-commerce means that the companies sell directly to the end-user. Amazon is an example of B2C as it sells its products on its e-commerce website. Another is through the use of their website, such as Linus Tech Tip’s store.
 
 ### 2. Business to Business (B2B)
+B2B E-commerce is the transaction of businesses to other businesses. An example would be sourcing products from manufacturers to wholesalers, such as selling shoes from a factory to a shop on an online platform. Nike and Adidas have their brand on online platforms such as Amazon may be an example of B2B.
 
 ### 3. Business to Government (B2G)
+B2G E-commerce is the transaction of goods and services through e-commerce to federal, state, and local government bodies. Examples of such services include Mark 43 where one of their works has the optimization of a police cloud data system and Senseware where their service provides a complete IoT Technology Stack (includes devices, communications, protocols, cloud platform, and applications).
 
 ### 4. Consumer to Consumer (C2C)
 C2C E-commerce refers to consumer-to-consumer transactions. Customers purchase goods from other customers through a third-party platform or business. Some examples of this are through the use of online auction-listing websites and selling applications. Some examples of these are eBay, Mercari, OLX, and Depop.
@@ -31,12 +34,16 @@ C2G E-Commerce refers to the consumer-to-government business model. This type of
 ## Advantages
 
 ### 1. Larger Market 
+E-commerce allows a business to tap into a larger market than a local market, especially in the age of globalization, Wherein one can have foreign goods delivered to their doorstep throughout the globe.
 
 ### 2. Personalized Marketing 
+E-Commerce allows the personalization of content viewed by consumers. Recommendations of products based on prior inquiries and personalized messaging are examples of personalized marketing.
 
 ### 3. Customer Insights 
+Most e-commerce platforms showcase the performance data of their stores. This allows businesses to access customer insights via data analytics.
 
 ### 4. Lower Cost 
+The infrastructure needed to start an E-commerce business and advertisement costs (billboards, flyers, etc.) are significantly lower. Allowing E-commerce businesses to start with lower investment and operational costs.
 
 
 ## Disadvantages
